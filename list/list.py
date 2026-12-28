@@ -51,4 +51,4 @@ newLIst = [11,12,13,15]
 myList.extend(newLIst)
 print(myList)
 
-#removing elements from a lis
+#removi
