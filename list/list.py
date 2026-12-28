@@ -18,6 +18,7 @@ print("milk" in shoppingList)
 print(shoppingList[-1])
 
 
+
 for i in shoppingList:
     print(i)
 
@@ -50,4 +51,4 @@ newLIst = [11,12,13,15]
 myList.extend(newLIst)
 print(myList)
 
-#removing elements from a list
+#removing elements from a lis
