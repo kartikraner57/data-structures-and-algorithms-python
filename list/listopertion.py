@@ -39,7 +39,7 @@ while (True):
     total = total + value
     count = count + 1
 average = total / count
-print('Average:', average)
+print('A
 #
 myList = list()
 while (True):
